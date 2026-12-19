@@ -1,0 +1,19 @@
+{
+  "name": "git-sweep",
+  "version": "0.1.0",
+  "description": "Sweep merged & stale branches out of your repos. A tiny, zero-dependency git hygiene CLI.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["git", "cli", "branches", "cleanup", "hygiene", "devtools"],
+  "bin": {
+    "git-sweep": "./src/index.ts"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "bun test",
+    "sweep": "bun run src/index.ts"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
